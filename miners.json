@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-09T01:18:08Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 27,
+  "count": 28,
   "miners": [
     {
       "name": "m01",
@@ -327,6 +327,17 @@
       "recommendedEscrowFlop": 2.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "flop-miner-01",
+      "operator": "akiaki524",
+      "miner": "5FcVYwKBLQrjvCcHL6fDVuH79uPsHucQBTxH4XX2ExS9bCZn",
+      "endpoint": "https://flop-mnr-01-7k2.duckdns.org:50267",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "precision": "BF16",
+      "minEscrowFlop": 0.5,
+      "maxTurns": 1024
     }
   ]
 }
